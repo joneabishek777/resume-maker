@@ -1,0 +1,165 @@
+.empty {
+  color: #aaa;
+  font-size: 13px;
+  text-align: center;
+  padding: 80px 20px;
+  opacity: 0.5;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.resume {
+  width: 750px;
+  max-width: 100%;
+  background: #fff;
+  color: #1a1a1a;
+  font-family: 'DM Sans', sans-serif;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.06), 0 24px 64px rgba(0,0,0,0.4);
+  border-radius: 2px;
+  padding: 40px 48px;
+  min-height: 1000px;
+}
+
+/* Header */
+.header { margin-bottom: 20px; }
+
+.name {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a1a;
+  letter-spacing: -0.5px;
+  margin-bottom: 10px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Summary */
+.summary {
+  font-size: 12px;
+  color: #444;
+  line-height: 1.75;
+}
+
+/* Education */
+.eduEntry { margin-bottom: 8px; }
+.eduEntry:last-child { margin-bottom: 0; }
+
+.entryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.entryTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.entryMeta {
+  font-size: 12px;
+  color: #555;
+}
+
+.entryGrade {
+  font-size: 12px;
+  color: #555;
+  margin-top: 2px;
+}
+
+.entryDate {
+  font-size: 11px;
+  color: #555;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.entryCompany {
+  font-size: 12px;
+  color: #555;
+  margin-top: 2px;
+}
+
+.entryTech {
+  font-size: 11px;
+  color: #666;
+  margin-top: 2px;
+  font-style: italic;
+}
+
+/* Skills */
+.skillsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 24px;
+}
+
+.skillGroup {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.skillLabel {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.skillValues {
+  color: #444;
+  margin-left: 4px;
+}
+
+/* Entries */
+.entry {
+  margin-bottom: 14px;
+}
+.entry:last-child { margin-bottom: 0; }
+
+.entryDesc {
+  margin-top: 6px;
+}
+
+.bullet {
+  font-size: 12px;
+  color: #333;
+  line-height: 1.65;
+  padding-left: 4px;
+}
+
+/* Projects */
+.projLinks {
+  display: flex;
+  gap: 16px;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #555;
+  flex-wrap: wrap;
+}
+
+/* Certifications */
+.certGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 4px;
+}
+
+.certItem {
+  font-size: 12px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.role {
+  font-size: 13px;
+  color: #555;
+  font-weight: 400;
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}

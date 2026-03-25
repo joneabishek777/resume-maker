@@ -1,0 +1,47 @@
+.bar {
+  display: flex;
+  gap: 8px;
+  padding: 16px 24px 0;
+}
+
+.inputWrap {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.prefix {
+  position: absolute;
+  left: 10px;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.input {
+  padding-left: 30px !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
+}
+
+.dot {
+  position: absolute;
+  right: 10px;
+  width: 7px;
+  height: 7px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.btn {
+  background: var(--accent2);
+  border: none;
+  border-radius: var(--radius);
+  padding: 0 16px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
+.btn:hover { opacity: 0.85; }
